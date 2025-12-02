@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact — TAMA ECOCRET</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">TAMAECOCRET</a>
+
+        <nav class="main-nav" id="main-nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="product.html">Products</a>
+          <a href="esg.html">ESG</a>
+          <a class="active" href="contact.html">Contact Us</a>
+          <a href="media.html">Media</a>
+          <a href="projects.html">Projects</a>
+        </nav>
+
+        <div class="header-action">
+          <a class="btn get-started" href="contact.html">Get a Quote</a>
+          <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact-section">
+        <div class="container contact-inner">
+          <h2 class="section-title">Contact Us</h2>
+          <p class="section-sub">Let's build green future together</p>
+
+          <div class="contact-card" style="max-width:520px;margin:18px auto;">
+            <form class="contact-form" action="#" method="post" onsubmit="event.preventDefault(); alert('Message sent (demo)');">
+              <label for="fullname">Full Name *</label>
+              <input id="fullname" name="fullname" type="text" placeholder="" required />
+
+              <label for="email">Email Address *</label>
+              <input id="email" name="email" type="email" placeholder="" required />
+
+              <label for="phone">Phone (Optional)</label>
+              <input id="phone" name="phone" type="tel" placeholder="" />
+
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="general">Select a subject</option>
+                <option value="quote">Request a Quote</option>
+                <option value="support">Technical Support</option>
+                <option value="partnership">Partnership</option>
+              </select>
+
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" required></textarea>
+
+              <button class="send-btn" type="submit">SEND MESSAGE</button>
+            </form>
+
+            <div class="contact-footer" style="margin-top:18px;text-align:center;">
+              <div class="contact-item">📍 Plot No. 42, Green Tower, Sector 18, Gurugram, Haryana 122015, India</div>
+              <div class="contact-item">📞 +91 98765 43210</div>
+              <div class="contact-item">✉️ info@greenfuture.com</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top cta-footer">
+        <div class="container">
+          <h2>Let's Build a Green Future Together</h2>
+          <p>Join us in revolutionizing sustainable construction with innovative, waste‑integrated building materials.</p>
+          <a class="btn white-pill" href="index.html#contact">Get in Touch</a>
+        </div>
+      </div>
+
+      <div class="footer-main">
+        <div class="container footer-grid">
+          <div class="col brand-col">
+            <div class="footer-brand">TAMAECOCRET</div>
+            <p class="footer-desc">Pioneering climate‑smart construction materials that transform waste into sustainable building solutions for a greener tomorrow.</p>
+          </div>
+
+          <div class="col">
+            <h4>Products</h4>
+            <ul class="footer-links">
+              <li><a href="product.html">TAMABLOC™</a></li>
+              <li><a href="#">TAMAPAVER™</a></li>
+            </ul>
+          </div>
+
+          <div class="col">
+            <h4>Company</h4>
+            <ul class="footer-links">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="esg.html">ESG</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <div class="copyright">© <span id="year"></span> TAMAECOCRET. All rights reserved.</div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <a class="floating-cta" href="contact.html" aria-label="Get a quote">Get a Quote</a>
+  </body>
+</html>
